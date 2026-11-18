@@ -288,3 +288,5 @@ html[data-theme="rose"] .studio-tab.is-active{background:var(--lime);border-colo
   .work-more-link { flex: 0 0 52px !important; width: 100% !important; height: 52px !important; min-height: 52px !important; max-height: 52px !important; }
   .work-more-arrow { width: 19px !important; height: 19px !important; }
 }
+
+.career-timeline{margin:9px 0 21px;max-width:570px}.career-timeline .career-proof{margin:0 0 8px}
